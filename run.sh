@@ -15,4 +15,4 @@ for source in "$repo_dir"/setup.sh "$repo_dir"/go.mod "$repo_dir"/go.sum "$repo_
     fi
 done
 
-exec "$executable" "$@" > output.csv
+exec "$executable" "$@"
