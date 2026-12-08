@@ -1,0 +1,7 @@
+LAZER_FALCON_3 {
+    global:
+        aggregate;
+        verify;
+        lazer_falcon_bytes_free;
+    local: *;
+};
